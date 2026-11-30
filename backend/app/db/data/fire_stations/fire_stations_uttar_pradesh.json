@@ -1,0 +1,834 @@
+[
+  {
+    "name": "Agra Fire Station",
+    "address": "5XGX+9P8, Police Lines Rd, Panchkuian, Rakabganj, Agra 282001, Uttar Pradesh",
+    "district": "Agra",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.9993226,
+        27.1759059
+      ]
+    },
+    "phone": "+91 94544 18448",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.7,
+    "reviewCount": 9
+  },
+  {
+    "name": "Shastripuram Fire Station",
+    "address": "6W3C+939, Lakhanpur, Shastripuram, Agra 282007, Uttar Pradesh",
+    "district": "Agra",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.9202843,
+        27.203376
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.1,
+    "reviewCount": 8
+  },
+  {
+    "name": "Fire Station Talanagari",
+    "address": "W4PP+9VJ, Sector 1, Talanagri, Talashpur, Aligarh 202002, Uttar Pradesh",
+    "district": "Aligarh",
+    "city": "Aligarh",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        78.137131,
+        27.9359738
+      ]
+    },
+    "phone": "+91 94544 18489",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 2
+  },
+  {
+    "name": "Akbarpur Fire Station",
+    "address": "CGPF+F4G, Harlalka Rd, Rasulabad Hospatti, Akbarpur 224122, Uttar Pradesh",
+    "district": "Ambedkar Nagar",
+    "city": "Akbarpur",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.522814,
+        26.4361819
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.6,
+    "reviewCount": 12
+  },
+  {
+    "name": "Fire Station Aalapur",
+    "address": "FR64+CWR, Patna Mubarakpur 224129, Uttar Pradesh",
+    "district": "Ambedkar Nagar",
+    "city": "Aalapur",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.807281,
+        26.4611162
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 2
+  },
+  {
+    "name": "Fire Station Rajesultanpur",
+    "address": "834H+7QX, Vajay Nagar, Bachuwapar 224176, Uttar Pradesh",
+    "district": "Ambedkar Nagar",
+    "city": "Rajesultanpur",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        83.079499,
+        26.3057284
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 1
+  },
+  {
+    "name": "Fire Station Jalalpur",
+    "address": "Jalalpur-Mittupur Road, Dharm Nagar, Jamauli, Jalalpur 224149, Uttar Pradesh",
+    "district": "Ambedkar Nagar",
+    "city": "Jalalpur",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.7342034,
+        26.3105023
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 1
+  },
+  {
+    "name": "CISF Fire Station",
+    "address": "HHVP+2JF, Khairpur 224238, Uttar Pradesh",
+    "district": "Ambedkar Nagar",
+    "city": "Tanda",
+    "state": "Uttar Pradesh",
+    "operator": "CISF",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.5865557,
+        26.5925671
+      ]
+    },
+    "phone": "+91 5273 284 213",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.7,
+    "reviewCount": 7
+  },
+  {
+    "name": "Fire Station Auraiya",
+    "address": "FG93+54F, Gursahaiganj - Jalaun Rd, Hashmat Nagar, Auraiya 206122, Uttar Pradesh",
+    "district": "Auraiya",
+    "city": "Auraiya",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        79.5028001,
+        26.4679403
+      ]
+    },
+    "phone": "+91 94544 18417",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.0,
+    "reviewCount": 15
+  },
+  {
+    "name": "Police Fire Station Ayodhya",
+    "address": "Q5WR+PQF, Sai Nagar, Ayodhya 224123, Uttar Pradesh",
+    "district": "Ayodhya",
+    "city": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.1919229,
+        26.7968228
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.5,
+    "reviewCount": 8
+  },
+  {
+    "name": "Airport Fire Station, Ayodhya",
+    "address": "P5X2+2XG, Maharishi Valmiki International Airport, Faizabad 224133, Uttar Pradesh",
+    "district": "Ayodhya",
+    "city": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "operator": "Airport",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.1524626,
+        26.7475694
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.6,
+    "reviewCount": 22
+  },
+  {
+    "name": "Fire Station Azamgarh",
+    "address": "35HH+6RG, Brahmasthan, Azamgarh 276001, Uttar Pradesh",
+    "district": "Azamgarh",
+    "city": "Azamgarh",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        83.1795749,
+        26.0780687
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.9,
+    "reviewCount": 8
+  },
+  {
+    "name": "Mahrajganj Fire Station",
+    "address": "742C+C2Q, Mahrajganj 276137, Uttar Pradesh",
+    "district": "Azamgarh",
+    "city": "Mahrajganj",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        83.1201049,
+        26.2510767
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.0,
+    "reviewCount": 2
+  },
+  {
+    "name": "Police Fire Station Baghpat",
+    "address": "X6G5+VGQ, Police Line, Baghpat 250609, Uttar Pradesh",
+    "district": "Baghpat",
+    "city": "Baghpat",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2088466,
+        28.9772023
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.5,
+    "reviewCount": 2
+  },
+  {
+    "name": "Fire Station Ballia",
+    "address": "Q49W+8Q4, Police Line, Ballia 277001, Uttar Pradesh",
+    "district": "Ballia",
+    "city": "Ballia",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        84.1469529,
+        25.7682697
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.4,
+    "reviewCount": 5
+  },
+  {
+    "name": "Fire Station Balrampur",
+    "address": "Near Chini Mill, Bishunapur, Balrampur 271201, Uttar Pradesh",
+    "district": "Balrampur",
+    "city": "Balrampur",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.1663209,
+        27.4087851
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.3,
+    "reviewCount": 4
+  },
+  {
+    "name": "Fire Station Banda",
+    "address": "National Highway 76, Gular Naka, Banda 210001, Uttar Pradesh",
+    "district": "Banda",
+    "city": "Banda",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        80.3389891,
+        25.4738354
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 2
+  },
+  {
+    "name": "Fire Station Barabanki",
+    "address": "Preet Vihar Colony, Civil Lines, Barabanki 225001, Uttar Pradesh",
+    "district": "Barabanki",
+    "city": "Barabanki",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        81.1818329,
+        26.9312424
+      ]
+    },
+    "phone": "+91 94544 18727",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.5,
+    "reviewCount": 11
+  },
+  {
+    "name": "Fire Station Basti",
+    "address": "Kotwali, Basti 272001, Uttar Pradesh",
+    "district": "Basti",
+    "city": "Basti",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.7543349,
+        26.7998272
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.0,
+    "reviewCount": 2
+  },
+  {
+    "name": "Fire Station Bhadohi",
+    "address": "9G9J+64F, NH 731B, Pipris 221401, Uttar Pradesh",
+    "district": "Bhadohi",
+    "city": "Bhadohi",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.53031,
+        25.3680541
+      ]
+    },
+    "phone": "+91 94544 18638",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 5
+  },
+  {
+    "name": "Fire Station Bijnor",
+    "address": "94J6+X3M, Bairaj Road, Khedki, Jhakari Bangar 246701, Uttar Pradesh",
+    "district": "Bijnor",
+    "city": "Bijnor",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        78.1101703,
+        29.3824639
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.2,
+    "reviewCount": 12
+  },
+  {
+    "name": "Fire Station Bulandshahr",
+    "address": "Moti Bagh, Kotiyat, Bulandshahr 203001, Uttar Pradesh",
+    "district": "Bulandshahr",
+    "city": "Bulandshahr",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.8555081,
+        28.4066266
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.3,
+    "reviewCount": 7
+  },
+  {
+    "name": "Fire Station B.B. Nagar",
+    "address": "JWPW+77V, Bhawan Bahadur Nagar, B.B. Nagar 203402, Uttar Pradesh",
+    "district": "Bulandshahr",
+    "city": "B.B. Nagar",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.9456816,
+        28.6357387
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.7,
+    "reviewCount": 6
+  },
+  {
+    "name": "Fire Station Chitrakoot",
+    "address": "6X2J+V6W, Khoh, Chitrakoot 210205, Uttar Pradesh",
+    "district": "Chitrakoot",
+    "city": "Chitrakoot",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        80.9805913,
+        25.2022363
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 1
+  },
+  {
+    "name": "Deoria Fire Station",
+    "address": "FQQJ+M3H, Gorakhpur - Deoria Hwy, Bhatwaliya, Deoria 274001, Uttar Pradesh",
+    "district": "Deoria",
+    "city": "Deoria",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        83.7802483,
+        26.489189
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.0,
+    "reviewCount": 8
+  },
+  {
+    "name": "Fire Station Saket Nagar",
+    "address": "FQXP+56W, Saket Nagar, Deoria 274001, Uttar Pradesh",
+    "district": "Deoria",
+    "city": "Deoria",
+    "state": "Uttar Pradesh",
+    "operator": "UP Fire & Emergency Services",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        83.7855771,
+        26.4979925
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 1
+  }
+]

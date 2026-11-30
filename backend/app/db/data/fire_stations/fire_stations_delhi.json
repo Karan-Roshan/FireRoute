@@ -1,0 +1,901 @@
+[
+  {
+    "name": "Hari Nagar Fire Station",
+    "address": "J4C6+X33, Shaheed Mangal Pandey Marg, Near DDU Hospital, Maya Enclave, Hari Nagar, New Delhi, Delhi 110064",
+    "district": "West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1101618,
+        28.6223831
+      ]
+    },
+    "phone": "+91 11 2514 1433",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.6,
+    "reviewCount": 11
+  },
+  {
+    "name": "Jawala Heri Fire Station",
+    "address": "M492+H5M, Chaudhary Balbir Singh Marg, A 2B Block, Paschim Vihar, Delhi 110063",
+    "district": "West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.100425,
+        28.66896
+      ]
+    },
+    "phone": "+91 11 2526 2095",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.6,
+    "reviewCount": 5
+  },
+  {
+    "name": "Moti Nagar Fire Station",
+    "address": "Najafgarh Rd, Moti Nagar Industrial Area, Karam Pura, New Delhi, Delhi 110015",
+    "district": "West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1456303,
+        28.6598401
+      ]
+    },
+    "phone": "+91 11 2510 1151",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.5,
+    "reviewCount": 22
+  },
+  {
+    "name": "Fire Station Paschim Vihar",
+    "address": "A 4 Block, Paschim Vihar, Delhi 110063",
+    "district": "West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1122565,
+        28.6734045
+      ]
+    },
+    "phone": "+91 11 2526 2095",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.5,
+    "reviewCount": 25
+  },
+  {
+    "name": "Fire Station Kirti Nagar",
+    "address": "J4QM+RVC, Satguru Ram Singh Rd, Kirti Nagar Industrial Area, New Delhi, Delhi 110015",
+    "district": "West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.134629,
+        28.639569
+      ]
+    },
+    "phone": "+91 11 2593 4846",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.4,
+    "reviewCount": 44
+  },
+  {
+    "name": "Janakpuri Fire Station",
+    "address": "J3CR+FCP, Lal Sai Marg, Block C2B, Janakpuri, New Delhi, Delhi 110058",
+    "district": "West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.0910873,
+        28.6212135
+      ]
+    },
+    "phone": "+91 11 2552 2000",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.3,
+    "reviewCount": 30
+  },
+  {
+    "name": "Fire Station Naraina",
+    "address": "J4MQ+5J6, Goswami Girdhari Lal Marg, Naraina Industrial Area Phase 1, New Delhi, Delhi 110028",
+    "district": "West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1390023,
+        28.632908
+      ]
+    },
+    "phone": "+91 11 2579 8798",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.2,
+    "reviewCount": 17
+  },
+  {
+    "name": "Narela Fire Station",
+    "address": "Bawana Rd, Narela Mandi, Narela, Delhi 110040",
+    "district": "North",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.0878532,
+        28.84882
+      ]
+    },
+    "phone": "+91 11 2778 5311",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.4,
+    "reviewCount": 8
+  },
+  {
+    "name": "Fire Station Jahangir Puri",
+    "address": "P5MF+JX2, 2956, Outer Ring Rd, Bhalswa Jahangirpuri, Delhi 110033",
+    "district": "North",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1748754,
+        28.7340179
+      ]
+    },
+    "phone": "+91 11 2763 6006",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.4,
+    "reviewCount": 17
+  },
+  {
+    "name": "Fire Station Roop Nagar",
+    "address": "M6P3+24H, Block C, Maurice Nagar, Roop Nagar, Delhi 110007",
+    "district": "North",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2028693,
+        28.6850673
+      ]
+    },
+    "phone": "+91 11 2384 2505",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.3,
+    "reviewCount": 30
+  },
+  {
+    "name": "Bhorgarh Fire Station",
+    "address": "R4C2+JPP, DSIDC Industrial Area, Narela, Delhi 110040",
+    "district": "North",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1018349,
+        28.8215936
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.2,
+    "reviewCount": 10
+  },
+  {
+    "name": "Wazirpur Fire Station",
+    "address": "A-48, Maharishi Dayanand Marg, Wazirpur Industrial Area, Ashok Vihar, Delhi 110052",
+    "district": "North",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1648858,
+        28.7012741
+      ]
+    },
+    "phone": "+91 11 2737 2621",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.0,
+    "reviewCount": 22
+  },
+  {
+    "name": "Delhi Fire Station, Mayur Vihar",
+    "address": "Mayur Place, Phase I, Mayur Vihar, New Delhi, Delhi 110091",
+    "district": "East",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2991168,
+        28.5911223
+      ]
+    },
+    "phone": "+91 11 2617 3583",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.7,
+    "reviewCount": 13
+  },
+  {
+    "name": "Fire Station Laxmi Nagar",
+    "address": "J7RP+563, East Guru Angad Nagar, Swasthya Vihar, New Delhi, Delhi 110092",
+    "district": "East",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2855453,
+        28.6403807
+      ]
+    },
+    "phone": "+91 11 2241 7747",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.5,
+    "reviewCount": 22
+  },
+  {
+    "name": "Fire Station Mandawali",
+    "address": "Mother Dairy Marg, I.P. Extension, Patparganj, East Delhi, Delhi 110092",
+    "district": "East",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3071465,
+        28.6254815
+      ]
+    },
+    "phone": "+91 11 2272 1190",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.0,
+    "reviewCount": 22
+  },
+  {
+    "name": "CBD Shahdara Fire Station",
+    "address": "Opposite Fun City, Vishwas Nagar Extension, Karkardooma, Shahdara, Delhi 110032",
+    "district": "Shahdara",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2967215,
+        28.6619159
+      ]
+    },
+    "phone": "+91 11 2239 2230",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.2,
+    "reviewCount": 17
+  },
+  {
+    "name": "Fire Station Tahirpur",
+    "address": "M8M8+X43, Taharpur Village, Dilshad Garden, Delhi 110095",
+    "district": "Shahdara",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3152968,
+        28.6848949
+      ]
+    },
+    "phone": "+91 11 2259 4700",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.2,
+    "reviewCount": 17
+  },
+  {
+    "name": "Fire Station Geeta Colony",
+    "address": "Raja Ram Kohli Marg, Near St. Lawrence High School, Geeta Colony, New Delhi, Delhi 110031",
+    "district": "Shahdara",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2704201,
+        28.6534802
+      ]
+    },
+    "phone": "+91 11 2251 3330",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.2,
+    "reviewCount": 13
+  },
+  {
+    "name": "Vasant Kunj Fire Station",
+    "address": "G5Q3+28M, Pocket 4, Sector C, Vasant Kunj, New Delhi, Delhi 110070",
+    "district": "New Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1526165,
+        28.5378212
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 5.0,
+    "reviewCount": 4
+  },
+  {
+    "name": "Delhi Fire Station, Bhikaji Cama Place",
+    "address": "Trikoot Bhawan-4, Bhikaji Cama Place, Swami Vivekananda Marg, R.K. Puram, New Delhi, Delhi 110066",
+    "district": "New Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1842913,
+        28.568661
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.0,
+    "reviewCount": 22
+  },
+  {
+    "name": "Fire Station Prasad Nagar",
+    "address": "J5WJ+JC2, Guru Ravi Das Marg, Prasad Nagar, Karol Bagh, New Delhi, Delhi 110005",
+    "district": "Central",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1810102,
+        28.6465223
+      ]
+    },
+    "phone": "+91 11 2575 1999",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.2,
+    "reviewCount": 17
+  },
+  {
+    "name": "Fire Station Darya Ganj",
+    "address": "Ansari Rd, Daryaganj, New Delhi, Delhi 110002",
+    "district": "Central",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2438261,
+        28.6461953
+      ]
+    },
+    "phone": "+91 11 2326 8219",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 1,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.1,
+    "reviewCount": 52
+  },
+  {
+    "name": "Rohini Sector 5 Fire Station",
+    "address": "P495+8Q5, Rohini Institutional Area, Sector 5, Rohini, New Delhi, Delhi 110085",
+    "district": "North West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1094946,
+        28.7182727
+      ]
+    },
+    "phone": "+91 11 2704 2777",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.5,
+    "reviewCount": 16
+  },
+  {
+    "name": "Mangolpuri Fire Station",
+    "address": "A-29, Mangolpuri Industrial Area Phase II, Mangolpuri, Delhi 110083",
+    "district": "North West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1021698,
+        28.6862523
+      ]
+    },
+    "phone": "+91 11 2701 5280",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.1,
+    "reviewCount": 11
+  },
+  {
+    "name": "Najafgarh Fire Station",
+    "address": "136, MDR, Najafgarh Village, Najafgarh, Delhi 110043",
+    "district": "South West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        76.9767608,
+        28.6121804
+      ]
+    },
+    "phone": "+91 11 2801 2214",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.4,
+    "reviewCount": 18
+  },
+  {
+    "name": "Fire Station Dwarka",
+    "address": "Road No. 201, Sector 6, Dwarka, New Delhi, Delhi 110075",
+    "district": "South West",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.0641401,
+        28.5973681
+      ]
+    },
+    "phone": "+91 11 2808 2565",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 3,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.1,
+    "reviewCount": 32
+  },
+  {
+    "name": "Fire Station Okhla Phase I",
+    "address": "G7FM+C2F, Pocket C, Okhla Phase I, Okhla Industrial Estate, New Delhi, Delhi 110020",
+    "district": "South East",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2825601,
+        28.5235615
+      ]
+    },
+    "phone": "+91 11 2637 1344",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.2,
+    "reviewCount": 5
+  },
+  {
+    "name": "Nehru Place Fire Station",
+    "address": "G7X4+MMJ, Nehru Place, New Delhi, Delhi 110019",
+    "district": "South East",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2566549,
+        28.5492015
+      ]
+    },
+    "phone": "+91 11 2644 5230",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.1,
+    "reviewCount": 17
+  },
+  {
+    "name": "Fire Station Gokalpur",
+    "address": "Mangal Pandey Marg, Loni Rd, Kardam Puri Extension, Shahdara, Delhi 110093",
+    "district": "North East",
+    "city": "Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2911603,
+        28.7004017
+      ]
+    },
+    "phone": "+91 11 2281 5612",
+    "status": "ACTIVE",
+    "stationType": null,
+    "totalFireTrucks": 3,
+    "availableFireTrucks": 2,
+    "firefightersOnDuty": null,
+    "vehicles": {
+      "waterTender": null,
+      "ladderTruck": null,
+      "rescueVan": null
+    },
+    "waterCapacityLitres": null,
+    "hasHazmatUnit": null,
+    "hasRescueTeam": null,
+    "operatingHours": "24x7",
+    "rating": 4.3,
+    "reviewCount": 34
+  }
+]

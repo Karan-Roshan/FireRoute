@@ -1,0 +1,22 @@
+# Runtime
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+sqlalchemy==2.0.52
+pydantic==2.13.5
+pydantic-settings==2.15.0
+python-dotenv==1.1.1
+
+# Outbound HTTP, used by the geocoding provider.
+httpx==0.28.1
+
+# MySQL driver. `cryptography` is required by PyMySQL for MySQL 8's
+# default caching_sha2_password authentication.
+pymysql==1.2.0
+cryptography==46.0.3
+
+# PostgreSQL driver, for hosted deployments. Render, Railway and Fly all hand
+# out a `postgresql://` URL, which SQLAlchemy routes through psycopg2 by
+# default - so this is the only change the database swap needs. Nothing in the
+# models is dialect-specific, and the engine already applies `pool_pre_ping`
+# for every non-SQLite backend.
+psycopg2-binary==2.9.12

@@ -1,0 +1,882 @@
+[
+  {
+    "name": "New Delhi Fire Station 1",
+    "address": "Station Road 1, New Delhi",
+    "district": "South Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.21,
+        28.5672
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 2478,
+    "availableFireTrucks": 35,
+    "rating": 4.6,
+    "reviewCount": 1820
+  },
+  {
+    "name": "New Delhi Fire Station 2",
+    "address": "Station Road 2, New Delhi",
+    "district": "South Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2065,
+        28.5679
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1531,
+    "availableFireTrucks": 28,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Mumbai Fire Station 1",
+    "address": "Station Road 1, Mumbai",
+    "district": "Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        72.8419,
+        19.0033
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1800,
+    "availableFireTrucks": 22,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Mumbai Fire Station 2",
+    "address": "Station Road 2, Mumbai",
+    "district": "Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        72.862,
+        19.04
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1400,
+    "availableFireTrucks": 18,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Pune Fire Station 1",
+    "address": "Station Road 1, Pune",
+    "district": "Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.8743,
+        18.5286
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1296,
+    "availableFireTrucks": 14,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bengaluru Fire Station 1",
+    "address": "Station Road 1, Bengaluru",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.5731,
+        12.9634
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1000,
+    "availableFireTrucks": 35,
+    "rating": 3.9,
+    "reviewCount": 310
+  },
+  {
+    "name": "Bengaluru Fire Station 2",
+    "address": "Station Road 2, Bengaluru",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.6212,
+        12.9304
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1200,
+    "availableFireTrucks": 28,
+    "rating": 4.2,
+    "reviewCount": 520
+  },
+  {
+    "name": "Bengaluru Fire Station 3",
+    "address": "Station Road 3, Bengaluru",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.6494,
+        12.9591
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 650,
+    "availableFireTrucks": 18,
+    "rating": 4.3,
+    "reviewCount": 780
+  },
+  {
+    "name": "Bengaluru Fire Station 4",
+    "address": "Station Road 4, Bengaluru",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.6903,
+        12.8006
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1500,
+    "availableFireTrucks": 40,
+    "rating": 4.5,
+    "reviewCount": 940
+  },
+  {
+    "name": "Chennai Fire Station 1",
+    "address": "Station Road 1, Chennai",
+    "district": "Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        80.2757,
+        13.0827
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 2772,
+    "availableFireTrucks": 30,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Chennai Fire Station 2",
+    "address": "Station Road 2, Chennai",
+    "district": "Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        80.2497,
+        13.0632
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 560,
+    "availableFireTrucks": 15,
+    "rating": 4.4,
+    "reviewCount": 1120
+  },
+  {
+    "name": "Madurai Fire Station 1",
+    "address": "Station Road 1, Madurai",
+    "district": "Madurai",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        78.1193,
+        9.9195
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 2350,
+    "availableFireTrucks": 12,
+    "rating": 3.4,
+    "reviewCount": 150
+  },
+  {
+    "name": "Hyderabad Fire Station 1",
+    "address": "Station Road 1, Hyderabad",
+    "district": "Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        78.4483,
+        17.4239
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1489,
+    "availableFireTrucks": 20,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Hyderabad Fire Station 2",
+    "address": "Station Road 2, Hyderabad",
+    "district": "Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        78.4747,
+        17.373
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1168,
+    "availableFireTrucks": 16,
+    "rating": 3.6,
+    "reviewCount": 190
+  },
+  {
+    "name": "Lucknow Fire Station 1",
+    "address": "Station Road 1, Lucknow",
+    "district": "Lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        80.9126,
+        26.869
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 4000,
+    "availableFireTrucks": 26,
+    "rating": 4.1,
+    "reviewCount": 460
+  },
+  {
+    "name": "Lucknow Fire Station 2",
+    "address": "Station Road 2, Lucknow",
+    "district": "Lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        80.947,
+        26.749
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1032,
+    "availableFireTrucks": 14,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Varanasi Fire Station 1",
+    "address": "Station Road 1, Varanasi",
+    "district": "Varanasi",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.9913,
+        25.2677
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1500,
+    "availableFireTrucks": 20,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Jaipur Fire Station 1",
+    "address": "Station Road 1, Jaipur",
+    "district": "Jaipur",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        75.814,
+        26.899
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 2000,
+    "availableFireTrucks": 24,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Jodhpur Fire Station 1",
+    "address": "Station Road 1, Jodhpur",
+    "district": "Jodhpur",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.03,
+        26.25
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 750,
+    "availableFireTrucks": 18,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Ahmedabad Fire Station 1",
+    "address": "Station Road 1, Ahmedabad",
+    "district": "Ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        72.606,
+        23.053
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 2800,
+    "availableFireTrucks": 30,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Vadodara Fire Station 1",
+    "address": "Station Road 1, Vadodara",
+    "district": "Vadodara",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.1812,
+        22.3072
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1500,
+    "availableFireTrucks": 10,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Chandigarh Fire Station 1",
+    "address": "Station Road 1, Chandigarh",
+    "district": "Chandigarh",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        76.7749,
+        30.7649
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1948,
+    "availableFireTrucks": 25,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Amritsar Fire Station 1",
+    "address": "Station Road 1, Amritsar",
+    "district": "Amritsar",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        74.8723,
+        31.634
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1100,
+    "availableFireTrucks": 12,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Shimla Fire Station 1",
+    "address": "Station Road 1, Shimla",
+    "district": "Shimla",
+    "city": "Shimla",
+    "state": "Himachal Pradesh",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.1734,
+        31.1048
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 750,
+    "availableFireTrucks": 8,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Patna Fire Station 1",
+    "address": "Station Road 1, Patna",
+    "district": "Patna",
+    "city": "Patna",
+    "state": "Bihar",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        85.105,
+        25.615
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1000,
+    "availableFireTrucks": 12,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Srinagar Fire Station 1",
+    "address": "Station Road 1, Srinagar",
+    "district": "Srinagar",
+    "city": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        74.81,
+        34.144
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 650,
+    "availableFireTrucks": 10,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Kolkata Fire Station 1",
+    "address": "Station Road 1, Kolkata",
+    "district": "Kolkata",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        88.3639,
+        22.5726
+      ]
+    },
+    "phone": null,
+    "status": "FULL",
+    "totalFireTrucks": 1750,
+    "availableFireTrucks": 0,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Kolkata Fire Station 2",
+    "address": "Station Road 2, Kolkata",
+    "district": "Kolkata",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        88.343,
+        22.539
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1775,
+    "availableFireTrucks": 18,
+    "rating": 3.8,
+    "reviewCount": 280
+  },
+  {
+    "name": "Cuttack Fire Station 1",
+    "address": "Station Road 1, Cuttack",
+    "district": "Cuttack",
+    "city": "Cuttack",
+    "state": "Odisha",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        85.8792,
+        20.4686
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 2000,
+    "availableFireTrucks": 16,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bhubaneswar Fire Station 1",
+    "address": "Station Road 1, Bhubaneswar",
+    "district": "Khordha",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        85.77,
+        20.22
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 960,
+    "availableFireTrucks": 20,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Ranchi Fire Station 1",
+    "address": "Station Road 1, Ranchi",
+    "district": "Ranchi",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        85.33,
+        23.39
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1500,
+    "availableFireTrucks": 10,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bhopal Fire Station 1",
+    "address": "Station Road 1, Bhopal",
+    "district": "Bhopal",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.402,
+        23.261
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1200,
+    "availableFireTrucks": 14,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Raipur Fire Station 1",
+    "address": "Station Road 1, Raipur",
+    "district": "Raipur",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        81.633,
+        21.238
+      ]
+    },
+    "phone": null,
+    "status": "INACTIVE",
+    "totalFireTrucks": 1252,
+    "availableFireTrucks": 6,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Thiruvananthapuram Fire Station 1",
+    "address": "Station Road 1, Thiruvananthapuram",
+    "district": "Thiruvananthapuram",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        76.921,
+        8.521
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 2200,
+    "availableFireTrucks": 20,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Kochi Fire Station 1",
+    "address": "Station Road 1, Kochi",
+    "district": "Kochi",
+    "city": "Kochi",
+    "state": "Kerala",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        76.303,
+        10.027
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1350,
+    "availableFireTrucks": 22,
+    "rating": 4.5,
+    "reviewCount": 610
+  },
+  {
+    "name": "Guwahati Fire Station 1",
+    "address": "Station Road 1, Guwahati",
+    "district": "Kamrup Metropolitan",
+    "city": "Guwahati",
+    "state": "Assam",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        91.76,
+        26.15
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1500,
+    "availableFireTrucks": 12,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Panaji Fire Station 1",
+    "address": "Station Road 1, Panaji",
+    "district": "North Goa",
+    "city": "Panaji",
+    "state": "Goa",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.86,
+        15.46
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1050,
+    "availableFireTrucks": 10,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Imphal Fire Station 1",
+    "address": "Station Road 1, Imphal",
+    "district": "Imphal West",
+    "city": "Imphal",
+    "state": "Manipur",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        93.92,
+        24.8
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 1074,
+    "availableFireTrucks": 8,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Shillong Fire Station 1",
+    "address": "Station Road 1, Shillong",
+    "district": "East Khasi Hills",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        91.9,
+        25.61
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 300,
+    "availableFireTrucks": 8,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Puducherry Fire Station 1",
+    "address": "Station Road 1, Puducherry",
+    "district": "Puducherry",
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        79.781,
+        11.954
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 2200,
+    "availableFireTrucks": 18,
+    "rating": 4.2,
+    "reviewCount": 350
+  },
+  {
+    "name": "Kochi Fire Station 2",
+    "address": "Station Road 2, Kochi",
+    "district": "Kochi",
+    "city": "Kochi",
+    "state": "Kerala",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        76.28,
+        9.97
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 200,
+    "availableFireTrucks": 5,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bengaluru Fire Station 5",
+    "address": "Station Road 5, Bengaluru",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.5963,
+        13.1007
+      ]
+    },
+    "phone": null,
+    "status": "INACTIVE",
+    "totalFireTrucks": 120,
+    "availableFireTrucks": 6,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bengaluru Fire Station 6",
+    "address": "Station Road 6, Bengaluru",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.75,
+        12.9698
+      ]
+    },
+    "phone": null,
+    "status": "ACTIVE",
+    "totalFireTrucks": 80,
+    "availableFireTrucks": 4,
+    "rating": null,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bengaluru Fire Station 7",
+    "address": "Station Road 7, Bengaluru",
+    "district": "Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.5938,
+        12.925
+      ]
+    },
+    "phone": null,
+    "status": "FULL",
+    "totalFireTrucks": 300,
+    "availableFireTrucks": 0,
+    "rating": null,
+    "reviewCount": 0
+  }
+]
